@@ -36,16 +36,16 @@ I enjoy building intelligent software products that transform complex business p
 
 ---
 
-## 💼 Professional Journey
+<!-- <!-- ## 💼 Professional Journey
 
 | Organization | Engineering Focus |
 |:---|:---|
 | **AI20 Labs** | AI Engineering, Full Stack Development, Multi-Agent Systems & Workflow Automation |
 | **Prox** | Python Development, Backend Engineering & Data Automation |
 | **University of Oklahoma** | Internal Applications, Software Development & Operational Workflows |
-| **Sam Noble Museum** | Database Management, Data Engineering & Digitization |
+| **Sam Noble Museum** | Database Management, Data Engineering & Digitization | -->
 
----
+
 
 ## 🛠️ Technical Arsenal
 
