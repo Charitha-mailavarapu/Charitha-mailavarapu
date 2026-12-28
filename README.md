@@ -196,7 +196,7 @@ I enjoy building intelligent software products that transform complex business p
 
 ---
 
-## 🚀 Featured Projects
+<!-- ## 🚀 Featured Projects
 
 ### 🔍 Product Data Automation
 
@@ -216,9 +216,81 @@ An academic software project focused on diabetes monitoring.
 
 A web development project focused on library management.
 
-[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Charithavya/Library-Management-System)
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/Charithavya/Library-Management-System) -->
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="100%">
+
+### 📊 PlainQuery — AI-Powered Marketing Analytics
+
+An intelligent analytics application that transforms natural language business questions into SQL queries, interactive visualizations, and actionable data insights.
+
+**Engineering Highlights**
+
+- Natural language-to-SQL generation
+- Automated data visualization and tabular insights
+- Database-enforced access control
+- Transparent and inspectable SQL queries
+- AI-powered business intelligence workflows
+
+**Engineering Focus:** Python · Generative AI · SQL · Data Analytics · Data Security
+
+[![Repository](https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github)](https://github.com/Charitha-mailavarapu/plainquery)
+
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+### 🤖 Multi-Agent Ops Crew — Agentic AI & MCP
+
+An agentic AI project focused on coordinating specialized AI agents and integrating external tools through the Model Context Protocol (MCP) to automate complex operational workflows.
+
+**Engineering Focus**
+
+- Multi-agent system architecture
+- Agent orchestration and task delegation
+- Model Context Protocol integrations
+- Intelligent business workflow automation
+- Modular AI system design
+
+**Technical Focus:** Python · AI Agents · MCP · LLM Orchestration · Automation
+
+[![Repository](https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github)](https://github.com/Charitha-mailavarapu/multiagent-ops-crew-mcp)
+
+</td>
+</tr>
+<tr>
+<td width="100%">
+
+### 🏥 Healthcare RAG Assistant — Intelligent Document Retrieval
+
+A full stack AI application that enables users to query clinical documents and receive context-aware answers supported by exact source quotations and page-level citations.
+
+**Engineering Highlights**
+
+- Retrieval-augmented generation (RAG)
+- Semantic search using vector embeddings
+- Source-grounded responses with page-level citations
+- PostgreSQL with pgvector integration
+- Row-level security for controlled data access
+- Full stack architecture with FastAPI and React
+
+**Tech Stack:** Python · FastAPI · React · TypeScript · PostgreSQL · pgvector · RAG
+
+[![Repository](https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github)](https://github.com/Charitha-mailavarapu/healthcare-rag-assistant)
+
+</td>
+</tr>
+</table>
 
 ---
+
+
+<!-- ---
 
 ## 🔭 Project Roadmap
 
@@ -234,7 +306,7 @@ A planned retrieval-augmented generation system with document retrieval, grounde
 
 **Target stack:** Python · PostgreSQL · pgvector · LLMs · Pytest
 
----
+--- -->
 
 ## 🏗️ My Engineering Approach
 
