@@ -1,4 +1,3 @@
-# Charitha
 
 <div align="center">
 
