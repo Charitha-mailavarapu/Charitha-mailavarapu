@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:0891B2&height=230&section=header&text=Charithavya%20Mailavarapu&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20Full%20Stack%20Developer%20%7C%20AI%20Engineer&descAlignY=58&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:0891B2&height=230&section=header&text=Charitha%20Mailavarapu&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Python%20Full%20Stack%20Developer%20%7C%20AI%20Engineer&descAlignY=58&descSize=18"/>
 
 <a href="https://github.com/Charithavya">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;AI+%26+Agentic+Systems+Engineer;Building+Intelligent+Software+Products;Automating+Complex+Business+Workflows;Turning+Ideas+into+Working+Software" alt="Typing SVG"/>
